@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="images/password-generator.png" width="100%" alt="Password Generator">
+  <img src="images/password-generator-windows.png" width="50%" alt="Password Generator">
 </p>
 
 ---
