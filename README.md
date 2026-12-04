@@ -275,71 +275,18 @@ Les six outils ont attribué une évaluation positive au mot de passe testé.
 
 ### Captures des résultats
 
-<details>
-<summary><strong>🎓 Académie de Bordeaux</strong></summary>
+  <img src="images/password-generator-academie-de-bordeaux.png" width="100%" alt="Test Académie de Bordeaux">
 
-<br>
+  <img src="images/password-generator-bitwarden.png" width="100%" alt="Test Bitwarden">
 
-<p align="center">
-  <img src="images/tests/academie-bordeaux.png" width="100%" alt="Test Académie de Bordeaux">
-</p>
+  <img src="images/password-generator-kaspersky.png" width="100%" alt="Test Kaspersky">
 
-</details>
+  <img src="images/password-generator-mailinblack.png" width="100%" alt="Test Mailinblack">
 
-<details>
-<summary><strong>🔐 Bitwarden</strong></summary>
+  <img src="images/password-generator-nordpass.png" width="100%" alt="Test NordPass">
 
-<br>
+  <img src="images/password-generator-passwordmonster.png" width="100%" alt="Test PasswordMonster">
 
-<p align="center">
-  <img src="images/tests/bitwarden.png" width="100%" alt="Test Bitwarden">
-</p>
-
-</details>
-
-<details>
-<summary><strong>🛡️ Kaspersky</strong></summary>
-
-<br>
-
-<p align="center">
-  <img src="images/tests/kaspersky.png" width="100%" alt="Test Kaspersky">
-</p>
-
-</details>
-
-<details>
-<summary><strong>📧 Mailinblack</strong></summary>
-
-<br>
-
-<p align="center">
-  <img src="images/tests/mailinblack.png" width="100%" alt="Test Mailinblack">
-</p>
-
-</details>
-
-<details>
-<summary><strong>🔑 NordPass</strong></summary>
-
-<br>
-
-<p align="center">
-  <img src="images/tests/nordpass.png" width="100%" alt="Test NordPass">
-</p>
-
-</details>
-
-<details>
-<summary><strong>🔒 PasswordMonster</strong></summary>
-
-<br>
-
-<p align="center">
-  <img src="images/tests/passwordmonster.png" width="100%" alt="Test PasswordMonster">
-</p>
-
-</details>
 
 > [!IMPORTANT]
 > Les durées annoncées par ces outils sont des estimations théoriques. Elles dépendent notamment de la puissance de calcul, de la méthode d'attaque et de l'algorithme de stockage des mots de passe.
